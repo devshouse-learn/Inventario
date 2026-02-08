@@ -1,0 +1,5 @@
+[
+  { "id": 1, "nombre": "Laptop", "categoria": "Electrónica", "precio": 1200, "stock": 15 },
+  { "id": 2, "nombre": "Mouse", "categoria": "Accesorios", "precio": 25, "stock": 50 },
+  { "id": 3, "nombre": "Teclado", "categoria": "Accesorios", "precio": 40, "stock": 30 }
+]

@@ -1,0 +1,7 @@
+# Node
+node_modules/
+npm-debug.log
+.DS_Store
+.env
+backend/package-lock.json
+frontend/node_modules/
