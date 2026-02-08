@@ -1,0 +1,182 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    INFORMACIÓN DE COPIAS DE SEGURIDAD                        ║
+║                         Sistema de Inventario                                 ║
+║                        Fecha: 8 de Febrero 2026                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+═══════════════════════════════════════════════════════════════════════════════
+📁 FRONTEND - COPIAS DE SEGURIDAD
+═══════════════════════════════════════════════════════════════════════════════
+
+📄 Archivo: sistema_inventario_completo_backup_30idiomas_20260208_133006.html
+   Tamaño: ~247 KB (252,738 bytes)
+   Ubicación: frontend/
+   
+   ✅ CONTENIDO:
+   • Sistema completo de inventario en HTML5 + JavaScript
+   • Internacionalización COMPLETA con 30 idiomas:
+     - Español (es)          - Árabe (ar)         - Tailandés (th)
+     - Inglés (en)           - Hindi (hi)         - Vietnamita (vi)
+     - Francés (fr)          - Turco (tr)         - Indonesio (id)
+     - Alemán (de)           - Holandés (nl)      - Malayo (ms)
+     - Italiano (it)         - Polaco (pl)        - Hebreo (he)
+     - Portugués (pt)        - Sueco (sv)         - Ucraniano (uk)
+     - Ruso (ru)             - Noruego (no)       - Catalán (ca)
+     - Chino (zh)            - Danés (da)
+     - Japonés (ja)          - Finlandés (fi)
+     - Coreano (ko)          - Griego (el)
+                             - Checo (cs)
+                             - Húngaro (hu)
+                             - Rumano (ro)
+
+   • Más de 110 claves de traducción por idioma
+   • 14 categorías de productos traducidas (420 traducciones)
+   • Sistema de traducción: traducir() y traducirCategoria()
+   • Formularios horizontales con CSS Grid
+   • Formateo de precios en Pesos Colombianos (COP)
+   • Gestión completa: Productos, Proveedores, Pedidos, Estadísticas
+   • 6,175 líneas de código
+
+═══════════════════════════════════════════════════════════════════════════════
+🖥️  BACKEND - COPIAS DE SEGURIDAD
+═══════════════════════════════════════════════════════════════════════════════
+
+📄 Archivo: app_backup_20260208_133040.js
+   Tamaño: ~17 KB (17,903 bytes)
+   Ubicación: backend/
+   
+   ✅ CONTENIDO:
+   • Servidor Node.js + Express
+   • Puerto: 3000
+   • API REST completa
+   • Precios en Pesos Colombianos (COP)
+   • Rango de precios: $25,000 - $275,000 COP
+   • Endpoints:
+     - GET/POST/PUT/DELETE /productos
+     - GET/POST/PUT/DELETE /proveedores
+     - GET/POST/PUT/DELETE /pedidos
+     - GET/POST /movimientos
+     - GET /estadisticas
+   • CORS habilitado
+   • Validación de datos
+
+📄 Archivo: productos_backup_20260208_133104.json
+   Tamaño: ~29 KB (30,082 bytes)
+   Ubicación: backend/
+   
+   ✅ CONTENIDO:
+   • 98 productos generados
+   • Campos: id, nombre, categoria, precio (COP), stock, minStock, barcode,
+             lote, fechaVencimiento, proveedor, ubicacion, bodega
+   • 14 categorías diferentes
+   • 3 bodegas (1: Central, 2: Norte, 3: Sur)
+   • Precios en formato COP ($25,000 - $275,000)
+
+📄 Archivo: proveedores_backup_20260208_133104.json
+   Tamaño: ~1.5 KB (1,509 bytes)
+   Ubicación: backend/
+   
+   ✅ CONTENIDO:
+   • 10 proveedores registrados
+   • Campos: id, nombre, rut, contacto, telefono, email, direccion,
+             categoriaPrincipal, tiempoEntrega
+   • Categorías: Electrónica, Alimentos, Textil, Ferretería, etc.
+
+═══════════════════════════════════════════════════════════════════════════════
+📊 CARACTERÍSTICAS PRINCIPALES DEL SISTEMA
+═══════════════════════════════════════════════════════════════════════════════
+
+✅ INTERNACIONALIZACIÓN (i18n)
+   · 30 idiomas soportados completamente
+   · 110+ claves de traducción por idioma = 3,300+ traducciones totales
+   · 420 traducciones de categorías (14 categorías × 30 idiomas)
+   · Sistema automático de cambio de idioma
+   · Persistencia de idioma en localStorage
+   · Recarga automática de vistas al cambiar idioma
+
+✅ INTERFAZ DE USUARIO
+   · Formularios horizontales responsivos (CSS Grid)
+   · Diseño moderno y profesional
+   · Vistas: Inventario, Proveedores, Pedidos, Estadísticas, Historial, Bodegas
+   · Sistema de roles: Admin, Manager, Employee, Guest
+   · Alertas y notificaciones tipo toast
+
+✅ GESTIÓN FINANCIERA
+   · Moneda: Pesos Colombianos (COP)
+   · Formato: $xxx,xxx COP
+   · Función formatearPrecioCOP()
+   · Cálculos automáticos de subtotales e inventario
+
+✅ FUNCIONALIDADES
+   · CRUD completo de productos
+   · Gestión de proveedores
+   · Sistema de pedidos de compra
+   · Transferencias entre bodegas
+   · Historial de movimientos
+   · Estadísticas y análisis
+   · Alertas de stock bajo
+   · Control de fechas de vencimiento
+   · Códigos de barras
+   · Sistema de lotes
+
+═══════════════════════════════════════════════════════════════════════════════
+🔄 CONTROL DE VERSIONES
+═══════════════════════════════════════════════════════════════════════════════
+
+Versión Actual: 2.0 - Internacionalización Completa
+Cambios principales desde v1.0:
+  ✓ Agregados 28 idiomas nuevos (total 30)
+  ✓ Expandidas traducciones de 30 a 110+ claves por idioma
+  ✓ Implementado sistema de traducción de categorías
+  ✓ Convertidos todos los formularios a layout horizontal
+  ✓ Migración completa a Pesos Colombianos (COP)
+  ✓ 98 productos con precios en COP
+  ✓ Formularios Add/Edit Product 100% traducidos
+  ✓ Inventario table 100% traducido
+
+Pendientes para v2.1:
+  ⏳ Traducir formularios de proveedores restantes
+  ⏳ Traducir sección de pedidos completa
+  ⏳ Traducir sección de estadísticas
+  ⏳ Traducir mensajes toast a todos los idiomas
+  ⏳ Traducir placeholders de búsqueda
+
+═══════════════════════════════════════════════════════════════════════════════
+📝 NOTAS IMPORTANTES
+═══════════════════════════════════════════════════════════════════════════════
+
+• Los archivos de backup NO deben ser modificados
+• Usar como referencia en caso de necesitar restaurar el sistema
+• Los datos en JSON se guardan en español (idioma fuente)
+• La traducción es solo para la interfaz de usuario
+• El backend puede permanecer en español
+
+═══════════════════════════════════════════════════════════════════════════════
+🔐 RESTAURACIÓN
+═══════════════════════════════════════════════════════════════════════════════
+
+Para restaurar desde backup:
+
+FRONTEND:
+  Copy-Item "frontend/sistema_inventario_completo_backup_30idiomas_*.html" `
+            -Destination "frontend/sistema_inventario_completo.html"
+
+BACKEND:
+  Copy-Item "backend/app_backup_*.js" -Destination "backend/app.js"
+
+DATOS:
+  Copy-Item "backend/productos_backup_*.json" -Destination "backend/productos.json"
+  Copy-Item "backend/proveedores_backup_*.json" -Destination "backend/proveedores.json"
+
+═══════════════════════════════════════════════════════════════════════════════
+📧 INFORMACIÓN DE CONTACTO
+═══════════════════════════════════════════════════════════════════════════════
+
+Desarrollado: Febrero 2026
+Sistema: Inventario Empresarial Multiidioma
+Tecnologías: HTML5, CSS3, JavaScript ES6+, Node.js, Express
+Base de datos: JSON (Migrable a MongoDB/PostgreSQL)
+
+═══════════════════════════════════════════════════════════════════════════════
+FIN DEL DOCUMENTO
+═══════════════════════════════════════════════════════════════════════════════

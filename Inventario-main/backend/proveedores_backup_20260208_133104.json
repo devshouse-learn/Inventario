@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "nombre": "TechnoWorld S.A.",
+    "rut": "76.123.456-7",
+    "contacto": "Juan Pérez",
+    "telefono": "+56 9 8765 4321",
+    "email": "ventas@technoworld.cl",
+    "direccion": "Av. Tecnología 123, Santiago",
+    "categoria": "Electrónica",
+    "tiempoEntrega": "3-5 días"
+  },
+  {
+    "id": 2,
+    "nombre": "Distribuidora Global",
+    "rut": "77.234.567-8",
+    "contacto": "María González",
+    "telefono": "+56 9 7654 3210",
+    "email": "contacto@disglobal.cl",
+    "direccion": "Calle Principal 456, Valparaíso",
+    "categoria": "General",
+    "tiempoEntrega": "5-7 días"
+  },
+  {
+    "id": 3,
+    "nombre": "AlimEx Proveedores",
+    "rut": "78.345.678-9",
+    "contacto": "Carlos Rojas",
+    "telefono": "+56 9 6543 2109",
+    "email": "pedidos@alimex.cl",
+    "direccion": "Zona Industrial 789, Concepción",
+    "categoria": "Alimentos",
+    "tiempoEntrega": "1-2 días"
+  },
+  {
+    "id": 4,
+    "nombre": "OfficeMax Chile",
+    "rut": "79.456.789-0",
+    "contacto": "Ana Martínez",
+    "telefono": "+56 9 5432 1098",
+    "email": "ventas@officemax.cl",
+    "direccion": "Centro Comercial, La Serena",
+    "categoria": "Oficina",
+    "tiempoEntrega": "2-4 días"
+  },
+  {
+    "id": 5,
+    "nombre": "SportsPro Ltda.",
+    "rut": "80.567.890-1",
+    "contacto": "Pedro Sánchez",
+    "telefono": "+56 9 4321 0987",
+    "email": "info@sportspro.cl",
+    "direccion": "Av. Deportes 321, Antofagasta",
+    "categoria": "Deportes",
+    "tiempoEntrega": "4-6 días"
+  }
+]
